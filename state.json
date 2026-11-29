@@ -12,7 +12,7 @@
     "high": 6.0,
     "next_min": 7.0,
     "closed": false,
-    "seconds_left": 12060.47,
+    "seconds_left": 11471.342999999999,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -39,7 +39,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332534068/logitech-lift-vertical-wireless-mouse---graphi",
     "added": "2026-11-23T05:44:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332533172": {
@@ -51,11 +51,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-11-29T12:00:00",
     "currency": "CAD",
-    "bids": 30,
-    "high": 60.0,
-    "next_min": 62.5,
-    "closed": false,
-    "seconds_left": 100.327,
+    "bids": 0,
+    "high": 0,
+    "next_min": 0,
+    "closed": true,
+    "seconds_left": -368.83,
     "final": 0,
     "warned_soon": true,
     "history": [
@@ -102,7 +102,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332533172/monarch-specialties-computer-desk--l-shape--br",
     "added": "2026-11-23T06:06:24+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332401660": {
@@ -118,7 +118,7 @@
     "high": 82.5,
     "next_min": 85.0,
     "closed": false,
-    "seconds_left": 17154.23,
+    "seconds_left": 16565.01,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -185,7 +185,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332401660/bexevue-40-x24--standing-desk--electric",
     "added": "2026-11-23T06:06:24+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332534644": {
@@ -201,7 +201,7 @@
     "high": 42.5,
     "next_min": 45.0,
     "closed": false,
-    "seconds_left": 15384.119999999999,
+    "seconds_left": 14794.92,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -243,7 +243,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332534644/grandder-gaming-desk-40--with-power-outlet",
     "added": "2026-11-23T06:06:24+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332970341": {
@@ -259,7 +259,7 @@
     "high": 5.0,
     "next_min": 6.0,
     "closed": false,
-    "seconds_left": 16228.029999999999,
+    "seconds_left": 15638.813,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -286,7 +286,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332970341/bexevue-40-inch-white-gaming-desk-with-outlet",
     "added": "2026-11-25T13:01:05+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332970133": {
@@ -302,7 +302,7 @@
     "high": 16.0,
     "next_min": 17.0,
     "closed": false,
-    "seconds_left": 12677.943,
+    "seconds_left": 12088.71,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -329,7 +329,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332970133/pamray-50-inch-computer-desk-with-drawers",
     "added": "2026-11-25T13:01:05+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332972761": {
@@ -341,11 +341,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-11-29T12:00:00",
     "currency": "CAD",
-    "bids": 2,
+    "bids": 3,
     "high": 1.0,
     "next_min": 2.0,
     "closed": false,
-    "seconds_left": 4255.87,
+    "seconds_left": 3666.5299999999997,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -358,11 +358,16 @@
         "t": "2026-11-29T22:36:12+00:00",
         "high": 1.0,
         "bids": 2
+      },
+      {
+        "t": "2026-11-29T22:46:01+00:00",
+        "high": 1.0,
+        "bids": 3
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/332972761/logitech-mk335-full-size-wireless-keyboard---m",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332533131": {
@@ -374,11 +379,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-11-29T12:00:00",
     "currency": "CAD",
-    "bids": 40,
-    "high": 60.0,
-    "next_min": 62.5,
-    "closed": false,
-    "seconds_left": 91.777,
+    "bids": 0,
+    "high": 0,
+    "next_min": 0,
+    "closed": true,
+    "seconds_left": -137.647,
     "final": 0,
     "warned_soon": true,
     "history": [
@@ -400,7 +405,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332533131/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332533123": {
@@ -412,11 +417,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-11-29T12:00:00",
     "currency": "CAD",
-    "bids": 30,
-    "high": 57.5,
-    "next_min": 60.0,
-    "closed": false,
-    "seconds_left": 89.67999999999999,
+    "bids": 0,
+    "high": 0,
+    "next_min": 0,
+    "closed": true,
+    "seconds_left": -139.82,
     "final": 0,
     "warned_soon": true,
     "history": [
@@ -433,7 +438,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332533123/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332533106": {
@@ -445,11 +450,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-11-29T12:00:00",
     "currency": "CAD",
-    "bids": 30,
-    "high": 72.5,
-    "next_min": 75.0,
-    "closed": false,
-    "seconds_left": 85.603,
+    "bids": 0,
+    "high": 0,
+    "next_min": 0,
+    "closed": true,
+    "seconds_left": -503.98999999999995,
     "final": 0,
     "warned_soon": true,
     "history": [
@@ -466,7 +471,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332533106/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "333358093": {
@@ -482,7 +487,7 @@
     "high": 2.0,
     "next_min": 3.0,
     "closed": false,
-    "seconds_left": 7627.536999999999,
+    "seconds_left": 7037.883,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -494,7 +499,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/333358093/logitech-mk370-wireless-keyboard-mouse-combo",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332787355": {
@@ -510,7 +515,7 @@
     "high": 0,
     "next_min": 0,
     "closed": true,
-    "seconds_left": -10318.563,
+    "seconds_left": -10908.22,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -527,7 +532,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332787355/logitech-mk235-wireless-keyboard-mouse",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "333190521": {
@@ -539,11 +544,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-11-29T12:00:00",
     "currency": "CAD",
-    "bids": 3,
-    "high": 3.0,
-    "next_min": 4.0,
+    "bids": 4,
+    "high": 4.0,
+    "next_min": 5.0,
     "closed": false,
-    "seconds_left": 4949.367,
+    "seconds_left": 4359.663,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -556,11 +561,16 @@
         "t": "2026-11-29T22:36:12+00:00",
         "high": 3.0,
         "bids": 3
+      },
+      {
+        "t": "2026-11-29T22:46:01+00:00",
+        "high": 4.0,
+        "bids": 4
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333190521/logitech-mk345-full-size-wireless-keyboard-m",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   },
   "332970537": {
@@ -576,7 +586,7 @@
     "high": 0,
     "next_min": 0,
     "closed": true,
-    "seconds_left": -6520.732999999999,
+    "seconds_left": -7110.433,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -588,7 +598,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/332970537/dell-km3322w-wireless-keyboard-mouse",
     "added": "2026-11-29T07:02:35+00:00",
-    "checked": "2026-11-29T22:36:12+00:00",
+    "checked": "2026-11-29T22:46:01+00:00",
     "error": ""
   }
 }
