@@ -24,6 +24,7 @@ STATE_FILE = Path(__file__).parent / "state.json"
 ALERT_ON_CLOSE = True          # one email when a lot closes, with the final price
 ALERT_ENDING_SOON_MIN = 60     # one email when a lot has this many minutes left (0 = off)
 HISTORY_KEEP = 50              # bid changes kept per lot (shown on the dashboard)
+SEND_EMAILS = False            # False = only track bids (dashboard); True = also email alerts
 EMAIL_FROM = "Bid Watcher <onboarding@resend.dev>"  # Resend test sender: only delivers to your Resend account email
 
 # ---------------------------------------------------------------------------
@@ -92,6 +93,9 @@ def fetch_lot(url):
 
 
 def send_email(subject, text):
+    if not SEND_EMAILS:
+        print(f"[emails off] would have sent: {subject}")
+        return
     key = os.environ.get("RESEND_API_KEY", "").strip()
     to = os.environ.get("ALERT_TO", "").strip()
     if not key or not to:

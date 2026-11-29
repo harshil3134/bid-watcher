@@ -1,6 +1,7 @@
 # Bid Watcher
 
-Emails you when a HiBid lot gets a new bid, when it is about to end, and when it closes.
+Tracks bids on HiBid lots and can email you when a lot gets a new bid, is about to end, or closes.
+Emails are switched by `SEND_EMAILS` at the top of `watch.py` (currently off: dashboard only).
 Runs free on GitHub Actions every ~5 minutes. No server, no dependencies.
 
 **Dashboard:** https://harshil3134.github.io/bid-watcher/
