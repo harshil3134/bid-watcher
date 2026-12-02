@@ -1,16 +1,13 @@
-# One HiBid lot URL per line. Lines starting with # are ignored.
-# Add a line to start watching, delete it to stop.
-https://encoreauctions.hibid.com/lot/332534068/logitech-lift-vertical-wireless-mouse---graphi
-https://encoreauctions.hibid.com/lot/332533172/monarch-specialties-computer-desk--l-shape--br
-https://encoreauctions.hibid.com/lot/332401660/bexevue-40-x24--standing-desk--electric
-https://encoreauctions.hibid.com/lot/332534644/grandder-gaming-desk-40--with-power-outlet
-https://encoreauctions.hibid.com/lot/332970341/bexevue-40-inch-white-gaming-desk-with-outlet
-https://encoreauctions.hibid.com/lot/332970133/pamray-50-inch-computer-desk-with-drawers
-https://encoreauctions.hibid.com/lot/332972761/logitech-mk335-full-size-wireless-keyboard---m
-https://encoreauctions.hibid.com/lot/332533131/monarch-specialties-computer-desk-l-shape-br
-https://encoreauctions.hibid.com/lot/332533123/monarch-specialties-computer-desk-l-shape-br
-https://encoreauctions.hibid.com/lot/332533106/monarch-specialties-computer-desk-l-shape-br
-https://encoreauctions.hibid.com/lot/333358093/logitech-mk370-wireless-keyboard-mouse-combo
-https://encoreauctions.hibid.com/lot/332787355/logitech-mk235-wireless-keyboard-mouse
-https://encoreauctions.hibid.com/lot/333190521/logitech-mk345-full-size-wireless-keyboard-m
-https://encoreauctions.hibid.com/lot/332970537/dell-km3322w-wireless-keyboard-mouse
+https://encoreauctions.hibid.com/lot/333512025/monarch-specialties-computer-desk-l-shape-br
+
+https://encoreauctions.hibid.com/lot/333511759/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511691/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511725/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511925/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511728/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511825/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511665/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511568/monarch-specialties-computer-desk-l-shape-br
+https://encoreauctions.hibid.com/lot/333511672/monarch-specialties-computer-desk-l-shape-br
+
+https://encoreauctions.hibid.com/lot/333511672/monarch-specialties-computer-desk-l-shape-br
