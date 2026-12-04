@@ -8,11 +8,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 2,
-    "high": 2.0,
-    "next_min": 3.0,
+    "bids": 9,
+    "high": 18.0,
+    "next_min": 19.0,
     "closed": false,
-    "seconds_left": 253924.653,
+    "seconds_left": 214113.033,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -20,11 +20,16 @@
         "t": "2026-12-02T19:20:19+00:00",
         "high": 2.0,
         "bids": 2
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 18.0,
+        "bids": 9
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333512025/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511759": {
@@ -36,11 +41,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 7,
-    "high": 11.0,
-    "next_min": 12.0,
+    "bids": 10,
+    "high": 17.0,
+    "next_min": 18.0,
     "closed": false,
-    "seconds_left": 253656.503,
+    "seconds_left": 214098.887,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -53,11 +58,16 @@
         "t": "2026-12-03T19:58:33+00:00",
         "high": 11.0,
         "bids": 7
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 17.0,
+        "bids": 10
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511759/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511691": {
@@ -69,11 +79,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 10,
-    "high": 9.0,
-    "next_min": 10.0,
+    "bids": 11,
+    "high": 10.0,
+    "next_min": 11.0,
     "closed": false,
-    "seconds_left": 253596.32299999997,
+    "seconds_left": 214092.667,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -86,11 +96,16 @@
         "t": "2026-12-03T19:58:33+00:00",
         "high": 9.0,
         "bids": 10
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 10.0,
+        "bids": 11
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511691/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511725": {
@@ -102,11 +117,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 6,
-    "high": 6.0,
-    "next_min": 7.0,
+    "bids": 10,
+    "high": 10.0,
+    "next_min": 11.0,
     "closed": false,
-    "seconds_left": 253624.153,
+    "seconds_left": 214094.56999999998,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -119,11 +134,16 @@
         "t": "2026-12-03T19:58:33+00:00",
         "high": 6.0,
         "bids": 6
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 10.0,
+        "bids": 10
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511725/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511925": {
@@ -135,11 +155,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 5,
-    "high": 5.0,
-    "next_min": 6.0,
+    "bids": 10,
+    "high": 13.0,
+    "next_min": 14.0,
     "closed": false,
-    "seconds_left": 253824.00999999998,
+    "seconds_left": 214108.36299999998,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -152,11 +172,16 @@
         "t": "2026-12-03T19:58:33+00:00",
         "high": 5.0,
         "bids": 5
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 13.0,
+        "bids": 10
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511925/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511728": {
@@ -168,11 +193,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 5,
-    "high": 6.0,
-    "next_min": 7.0,
+    "bids": 7,
+    "high": 8.0,
+    "next_min": 9.0,
     "closed": false,
-    "seconds_left": 253625.90999999997,
+    "seconds_left": 214096.21,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -185,11 +210,16 @@
         "t": "2026-12-03T19:58:33+00:00",
         "high": 6.0,
         "bids": 5
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 8.0,
+        "bids": 7
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511728/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511825": {
@@ -201,11 +231,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 4,
-    "high": 6.0,
-    "next_min": 7.0,
+    "bids": 8,
+    "high": 14.0,
+    "next_min": 15.0,
     "closed": false,
-    "seconds_left": 253723.81699999998,
+    "seconds_left": 214102,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -213,11 +243,16 @@
         "t": "2026-12-02T19:20:19+00:00",
         "high": 6.0,
         "bids": 4
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 14.0,
+        "bids": 8
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511825/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511665": {
@@ -233,7 +268,7 @@
     "high": 32.5,
     "next_min": 35.0,
     "closed": false,
-    "seconds_left": 253563.62999999998,
+    "seconds_left": 214087.843,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -250,7 +285,7 @@
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511665/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511568": {
@@ -262,11 +297,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 7,
-    "high": 7.0,
-    "next_min": 8.0,
+    "bids": 9,
+    "high": 9.0,
+    "next_min": 10.0,
     "closed": false,
-    "seconds_left": 253469.45299999998,
+    "seconds_left": 214083.74,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -279,11 +314,16 @@
         "t": "2026-12-03T19:58:33+00:00",
         "high": 7.0,
         "bids": 7
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 9.0,
+        "bids": 9
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511568/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   },
   "333511672": {
@@ -295,11 +335,11 @@
     "auctioneer": "Encore Auctions Inc",
     "auction_close": "2026-12-06T12:00:00",
     "currency": "CAD",
-    "bids": 9,
-    "high": 9.0,
-    "next_min": 10.0,
+    "bids": 11,
+    "high": 11.0,
+    "next_min": 12.0,
     "closed": false,
-    "seconds_left": 253577.337,
+    "seconds_left": 214089.62699999998,
     "final": 0,
     "warned_soon": false,
     "history": [
@@ -312,11 +352,16 @@
         "t": "2026-12-03T19:58:33+00:00",
         "high": 9.0,
         "bids": 9
+      },
+      {
+        "t": "2026-12-04T10:12:17+00:00",
+        "high": 11.0,
+        "bids": 11
       }
     ],
     "url": "https://encoreauctions.hibid.com/lot/333511672/monarch-specialties-computer-desk-l-shape-br",
     "added": "2026-12-02T19:20:19+00:00",
-    "checked": "2026-12-03T19:58:33+00:00",
+    "checked": "2026-12-04T10:12:17+00:00",
     "error": ""
   }
 }
